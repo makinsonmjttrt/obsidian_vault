@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "plugins": {
+    "superpowers@superpowers-dev": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/superpowers-dev/superpowers/5.0.2",
+        "version": "5.0.2",
+        "installedAt": "2026-03-13T10:18:49.323Z",
+        "lastUpdated": "2026-03-13T10:18:49.323Z",
+        "gitCommitSha": "363923f74aa9cd7b470c0aaa73dee629a8bfdc90"
+      }
+    ],
+    "ui-ux-pro-max@ui-ux-pro-max-skill": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.0.1",
+        "version": "2.0.1",
+        "installedAt": "2026-03-13T19:59:23.078Z",
+        "lastUpdated": "2026-03-13T19:59:23.078Z",
+        "gitCommitSha": "07f4ef3ac2568c25a3b0c8ef5165a86abc3e56e4"
+      }
+    ],
+    "claude-code-agents@claude-code-agents-local": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/claude-code-agents-local/claude-code-agents/3.0.0",
+        "version": "3.0.0",
+        "installedAt": "2026-03-13T20:05:00.000Z",
+        "lastUpdated": "2026-03-13T20:05:00.000Z",
+        "gitCommitSha": "c03b8450ec1536374c5d0741c1c623a5b70674ed"
+      }
+    ],
+    "claude-mem@claude-mem-local": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/claude-mem-local/claude-mem/10.4.1/plugin",
+        "version": "10.5.5",
+        "installedAt": "2026-03-13T20:12:00.000Z",
+        "lastUpdated": "2026-03-13T20:12:00.000Z",
+        "gitCommitSha": "237a4c37f84f9e9893bb92574666cc53a12a2106"
+      }
+    ],
+    "conductor@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/claude-code-workflows/conductor/1.2.1",
+        "version": "1.2.1",
+        "installedAt": "2026-03-17T21:48:04.929Z",
+        "lastUpdated": "2026-03-17T21:48:04.929Z",
+        "gitCommitSha": "1ad2f007d5e9ec822a2d79e727ac1dcdf5f66f11"
+      }
+    ],
+    "debugging-toolkit@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/claude-code-workflows/debugging-toolkit/1.2.0",
+        "version": "1.2.0",
+        "installedAt": "2026-03-17T21:49:27.781Z",
+        "lastUpdated": "2026-03-17T21:49:27.781Z",
+        "gitCommitSha": "1ad2f007d5e9ec822a2d79e727ac1dcdf5f66f11"
+      }
+    ],
+    "ralph-wiggum@claude-code": [
+      {
+        "scope": "user",
+        "installPath": "/Users/martynmakinson/.claude/plugins/cache/ralph-wiggum",
+        "version": "1.0.0",
+        "installedAt": "2026-03-19T06:00:00.000Z",
+        "lastUpdated": "2026-03-19T06:00:00.000Z",
+        "gitCommitSha": ""
+      }
+    ]
+  }
+}
